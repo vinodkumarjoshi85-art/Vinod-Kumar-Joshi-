@@ -4,8 +4,8 @@
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "Zayed Cricket Stadium, Abu Dhabi",
-      "status": "In Progress",
+      "venue": "Dubai International Cricket Stadium, Dubai",
+      "status": "DCP won",
       "score": []
     },
     {
@@ -20,7 +20,23 @@
       "name": "",
       "teams": [],
       "matchType": "T20",
+      "venue": "Zayed Cricket Stadium, Abu Dhabi",
+      "status": "MIE won",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "T20",
       "venue": "Sydney Cricket Ground, Sydney",
+      "status": "Preview",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "ODI",
+      "venue": "West End Park International Cricket Stadium, Doha",
       "status": "Preview",
       "score": []
     },
@@ -30,22 +46,6 @@
       "matchType": "T20",
       "venue": "Drummoyne Oval, Sydney",
       "status": "SYSW won",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "Dubai International Cricket Stadium, Dubai",
-      "status": "Preview",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "ODI",
-      "venue": "West End Park International Cricket Stadium, Doha",
-      "status": "PAKA won",
       "score": []
     }
   ]
