@@ -3,9 +3,17 @@
     {
       "name": "",
       "teams": [],
+      "matchType": "ODI",
+      "venue": "West End Park International Cricket Stadium, Doha",
+      "status": "SLA won",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
       "matchType": "T20",
-      "venue": "Sydney Cricket Ground, Sydney",
-      "status": "Ings Break",
+      "venue": "Dubai International Cricket Stadium, Dubai",
+      "status": "GG won",
       "score": []
     },
     {
@@ -19,25 +27,9 @@
     {
       "name": "",
       "teams": [],
-      "matchType": "ODI",
-      "venue": "West End Park International Cricket Stadium, Doha",
-      "status": "Preview",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
       "matchType": "T20",
-      "venue": "Zayed Cricket Stadium, Abu Dhabi",
-      "status": "Preview",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "Karen Rolton Oval, Adelaide, South Australia",
-      "status": "HBHW won",
+      "venue": "Sydney Cricket Ground, Sydney",
+      "status": "ENG won",
       "score": []
     },
     {
@@ -45,6 +37,14 @@
       "teams": [],
       "matchType": "T20",
       "venue": "Vidarbha Cricket Association Ground, Civil Lines, Nagpur",
+      "status": "Preview",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "T20",
+      "venue": "Maharashtra Cricket Association Stadium, Pune",
       "status": "Preview",
       "score": []
     }
