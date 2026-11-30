@@ -3,9 +3,25 @@
     {
       "name": "",
       "teams": [],
+      "matchType": "TEST",
+      "venue": "Hagley Oval, Christchurch",
+      "status": "Lunch",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
       "matchType": "ODI",
       "venue": "West End Park International Cricket Stadium, Doha",
       "status": "SLA won",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "T20",
+      "venue": "Vidarbha Cricket Association Ground, Civil Lines, Nagpur",
+      "status": "Preview",
       "score": []
     },
     {
@@ -19,25 +35,9 @@
     {
       "name": "",
       "teams": [],
-      "matchType": "TEST",
-      "venue": "Hagley Oval, Christchurch",
-      "status": "Stumps",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
       "matchType": "T20",
       "venue": "Sydney Cricket Ground, Sydney",
       "status": "ENG won",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "Vidarbha Cricket Association Ground, Civil Lines, Nagpur",
-      "status": "Preview",
       "score": []
     },
     {
