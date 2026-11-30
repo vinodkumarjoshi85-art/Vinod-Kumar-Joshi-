@@ -12,32 +12,32 @@
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "Vidarbha Cricket Association Ground, Civil Lines, Nagpur",
-      "status": "In Progress",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
-      "status": "VID won",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
-      "status": "Preview",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
       "venue": "Zayed Cricket Stadium, Abu Dhabi",
+      "status": "MIE won",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "ODI",
+      "venue": "Buffalo Park, East London",
       "status": "Preview",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "T20",
+      "venue": "Junction Oval, Melbourne",
+      "status": "Preview",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "T20",
+      "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+      "status": "BRD won",
       "score": []
     },
     {
