@@ -4,15 +4,15 @@
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "W.A.C.A. Ground, Perth",
+      "venue": "Vidarbha Cricket Association Ground, Civil Lines, Nagpur",
       "status": "In Progress",
       "score": []
     },
     {
       "name": "",
       "teams": [],
-      "matchType": "T20",
-      "venue": "Dubai International Cricket Stadium, Dubai",
+      "matchType": "ODI",
+      "venue": "St George's Park, Gqeberha",
       "status": "Preview",
       "score": []
     },
@@ -20,32 +20,32 @@
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "Dubai International Cricket Stadium, Dubai",
-      "status": "MIE won",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "TEST",
-      "venue": "Sydney Cricket Ground, Sydney",
-      "status": "Stumps",
+      "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+      "status": "In Progress",
       "score": []
     },
     {
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "Manuka Oval, Canberra",
-      "status": "AUS won",
+      "venue": "Sharjah Cricket Stadium, Sharjah",
+      "status": "Preview",
       "score": []
     },
     {
       "name": "",
       "teams": [],
       "matchType": "TEST",
-      "venue": "Hagley Oval, Christchurch",
-      "status": "Draw",
+      "venue": "Adelaide Oval, Adelaide",
+      "status": "In Progress",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "T20",
+      "venue": "W.A.C.A. Ground, Perth",
+      "status": "PRSW won",
       "score": []
     }
   ]
