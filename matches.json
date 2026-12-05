@@ -3,6 +3,22 @@
     {
       "name": "",
       "teams": [],
+      "matchType": "T20",
+      "venue": "North Sydney Oval, Sydney",
+      "status": "SYSW won",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "T20",
+      "venue": "Zayed Cricket Stadium, Abu Dhabi",
+      "status": "Preview",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
       "matchType": "ODI",
       "venue": "St George's Park, Gqeberha",
       "status": "RSA won",
@@ -20,14 +36,6 @@
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "North Sydney Oval, Sydney",
-      "status": "Preview",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
       "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
       "status": "DEL won",
       "score": []
@@ -38,14 +46,6 @@
       "matchType": "T20",
       "venue": "Vidarbha Cricket Association Ground, Civil Lines, Nagpur",
       "status": "RAJ won",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "Zayed Cricket Stadium, Abu Dhabi",
-      "status": "Preview",
       "score": []
     }
   ]
