@@ -5,7 +5,7 @@
       "teams": [],
       "matchType": "T20",
       "venue": "Dubai International Cricket Stadium, Dubai",
-      "status": "Preview",
+      "status": "SW won",
       "score": []
     },
     {
@@ -13,15 +13,7 @@
       "teams": [],
       "matchType": "ODI",
       "venue": "Wankhede Stadium, Mumbai",
-      "status": "In Progress",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "ODI",
-      "venue": "Newlands, Cape Town",
-      "status": "RSA won",
+      "status": "ENGAW won",
       "score": []
     },
     {
@@ -35,9 +27,17 @@
     {
       "name": "",
       "teams": [],
-      "matchType": "T20",
-      "venue": "Zayed Cricket Stadium, Abu Dhabi",
-      "status": "GG won",
+      "matchType": "TEST",
+      "venue": "St George's Park, Gqeberha",
+      "status": "Preview",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "ODI",
+      "venue": "Newlands, Cape Town",
+      "status": "RSA won",
       "score": []
     },
     {
