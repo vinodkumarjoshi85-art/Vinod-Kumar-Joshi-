@@ -3,9 +3,9 @@
     {
       "name": "",
       "teams": [],
-      "matchType": "TEST",
-      "venue": "Perth Stadium, Perth",
-      "status": "In Progress",
+      "matchType": "T20",
+      "venue": "Sharjah Cricket Stadium, Sharjah",
+      "status": "SW won",
       "score": []
     },
     {
@@ -13,31 +13,31 @@
       "teams": [],
       "matchType": "TEST",
       "venue": "St George's Park, Gqeberha",
-      "status": "Preview",
+      "status": "Stumps",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "TEST",
+      "venue": "Perth Stadium, Perth",
+      "status": "Stumps",
       "score": []
     },
     {
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "Dubai International Cricket Stadium, Dubai",
-      "status": "SW won",
+      "venue": "Windsor Park, Roseau, Dominica",
+      "status": "WIW won",
       "score": []
     },
     {
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "Sharjah Cricket Stadium, Sharjah",
+      "venue": "Saxton Oval, Nelson",
       "status": "Preview",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "ODI",
-      "venue": "Wankhede Stadium, Mumbai",
-      "status": "ENGAW won",
       "score": []
     },
     {
