@@ -3,9 +3,9 @@
     {
       "name": "",
       "teams": [],
-      "matchType": "T20",
-      "venue": "Sharjah Cricket Stadium, Sharjah",
-      "status": "SW won",
+      "matchType": "TEST",
+      "venue": "Perth Stadium, Perth",
+      "status": "In Progress",
       "score": []
     },
     {
@@ -19,9 +19,9 @@
     {
       "name": "",
       "teams": [],
-      "matchType": "TEST",
-      "venue": "Perth Stadium, Perth",
-      "status": "Stumps",
+      "matchType": "T20",
+      "venue": "Sharjah Cricket Stadium, Sharjah",
+      "status": "SW won",
       "score": []
     },
     {
@@ -35,17 +35,17 @@
     {
       "name": "",
       "teams": [],
-      "matchType": "T20",
-      "venue": "Saxton Oval, Nelson",
-      "status": "Preview",
+      "matchType": "ODI",
+      "venue": "Newlands, Cape Town",
+      "status": "RSA won",
       "score": []
     },
     {
       "name": "",
       "teams": [],
-      "matchType": "ODI",
-      "venue": "Newlands, Cape Town",
-      "status": "RSA won",
+      "matchType": "T20",
+      "venue": "Diamond Oval, Kimberley",
+      "status": "Preview",
       "score": []
     }
   ]
