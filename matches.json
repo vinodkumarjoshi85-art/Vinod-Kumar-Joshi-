@@ -3,9 +3,17 @@
     {
       "name": "",
       "teams": [],
-      "matchType": "TEST",
-      "venue": "Perth Stadium, Perth",
-      "status": "In Progress",
+      "matchType": "T20",
+      "venue": "Diamond Oval, Kimberley",
+      "status": "RSA won",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "T20",
+      "venue": "Dubai International Cricket Stadium, Dubai",
+      "status": "DCP won",
       "score": []
     },
     {
@@ -19,9 +27,9 @@
     {
       "name": "",
       "teams": [],
-      "matchType": "T20",
-      "venue": "Sharjah Cricket Stadium, Sharjah",
-      "status": "SW won",
+      "matchType": "TEST",
+      "venue": "Perth Stadium, Perth",
+      "status": "Stumps",
       "score": []
     },
     {
@@ -29,23 +37,15 @@
       "teams": [],
       "matchType": "T20",
       "venue": "Windsor Park, Roseau, Dominica",
-      "status": "WIW won",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "ODI",
-      "venue": "Newlands, Cape Town",
-      "status": "RSA won",
+      "status": "Preview",
       "score": []
     },
     {
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "Diamond Oval, Kimberley",
-      "status": "Preview",
+      "venue": "Acharya Stadium, Bengaluru",
+      "status": "KKG won",
       "score": []
     }
   ]
