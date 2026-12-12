@@ -3,9 +3,25 @@
     {
       "name": "",
       "teams": [],
+      "matchType": "T20",
+      "venue": "Willowmoore Park, Benoni",
+      "status": "No Result",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "ODI",
+      "venue": "ACA-VDCA Cricket Stadium, Visakhapatnam",
+      "status": "Preview",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
       "matchType": "TEST",
       "venue": "Perth Stadium, Perth",
-      "status": "In Progress",
+      "status": "Stumps",
       "score": []
     },
     {
@@ -13,14 +29,14 @@
       "teams": [],
       "matchType": "TEST",
       "venue": "St George's Park, Gqeberha",
-      "status": "Stumps",
+      "status": "Draw",
       "score": []
     },
     {
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "MA Chidambaram Stadium, Chennai",
+      "venue": "ICC Academy Ground No 2, Dubai",
       "status": "Preview",
       "score": []
     },
@@ -28,24 +44,8 @@
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "Willowmoore Park, Benoni",
+      "venue": "Windsor Park, Roseau, Dominica",
       "status": "Preview",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "Dubai International Cricket Stadium, Dubai",
-      "status": "Preview",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "Saxton Oval, Nelson",
-      "status": "NZW won",
       "score": []
     }
   ]
