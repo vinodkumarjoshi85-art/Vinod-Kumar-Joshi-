@@ -4,23 +4,7 @@
       "name": "",
       "teams": [],
       "matchType": "TEST",
-      "venue": "St George's Park, Gqeberha",
-      "status": "Stumps",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "Sharjah Cricket Stadium, Sharjah",
-      "status": "In Progress",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "ODI",
-      "venue": "Wankhede Stadium, Mumbai",
+      "venue": "Perth Stadium, Perth",
       "status": "In Progress",
       "score": []
     },
@@ -28,7 +12,7 @@
       "name": "",
       "teams": [],
       "matchType": "TEST",
-      "venue": "Perth Stadium, Perth",
+      "venue": "St George's Park, Gqeberha",
       "status": "Stumps",
       "score": []
     },
@@ -44,8 +28,24 @@
       "name": "",
       "teams": [],
       "matchType": "T20",
+      "venue": "Willowmoore Park, Benoni",
+      "status": "Preview",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "T20",
       "venue": "Dubai International Cricket Stadium, Dubai",
       "status": "Preview",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "T20",
+      "venue": "Saxton Oval, Nelson",
+      "status": "NZW won",
       "score": []
     }
   ]
