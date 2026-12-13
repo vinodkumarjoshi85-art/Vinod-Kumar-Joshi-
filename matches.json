@@ -3,17 +3,17 @@
     {
       "name": "",
       "teams": [],
-      "matchType": "T20",
-      "venue": "Willowmoore Park, Benoni",
-      "status": "No Result",
+      "matchType": "ODI",
+      "venue": "ACA-VDCA Cricket Stadium, Visakhapatnam",
+      "status": "In Progress",
       "score": []
     },
     {
       "name": "",
       "teams": [],
-      "matchType": "ODI",
-      "venue": "ACA-VDCA Cricket Stadium, Visakhapatnam",
-      "status": "Preview",
+      "matchType": "T20",
+      "venue": "Zayed Cricket Stadium, Abu Dhabi",
+      "status": "In Progress",
       "score": []
     },
     {
@@ -21,14 +21,6 @@
       "teams": [],
       "matchType": "TEST",
       "venue": "Perth Stadium, Perth",
-      "status": "Stumps",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "TEST",
-      "venue": "St George's Park, Gqeberha",
       "status": "Draw",
       "score": []
     },
@@ -37,15 +29,23 @@
       "teams": [],
       "matchType": "T20",
       "venue": "ICC Academy Ground No 2, Dubai",
-      "status": "Preview",
+      "status": "In Progress",
       "score": []
     },
     {
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "Windsor Park, Roseau, Dominica",
+      "venue": "SuperSport Park, Centurion",
       "status": "Preview",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "TEST",
+      "venue": "St George's Park, Gqeberha",
+      "status": "Draw",
       "score": []
     }
   ]
