@@ -3,25 +3,33 @@
     {
       "name": "",
       "teams": [],
+      "matchType": "T20",
+      "venue": "Zayed Cricket Stadium, Abu Dhabi",
+      "status": "In Progress",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "T20",
+      "venue": "The Gabba, Brisbane",
+      "status": "Preview",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "ODI",
+      "venue": "Wankhede Stadium, Mumbai",
+      "status": "INDWA won",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
       "matchType": "ODI",
       "venue": "ACA-VDCA Cricket Stadium, Visakhapatnam",
       "status": "SL won",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "SuperSport Park, Centurion",
-      "status": "No Result",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "Dubai International Cricket Stadium, Dubai",
-      "status": "DV won",
       "score": []
     },
     {
@@ -35,17 +43,9 @@
     {
       "name": "",
       "teams": [],
-      "matchType": "T20",
-      "venue": "Zayed Cricket Stadium, Abu Dhabi",
-      "status": "Preview",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "TEST",
-      "venue": "St George's Park, Gqeberha",
-      "status": "Draw",
+      "matchType": "ODI",
+      "venue": "JSCA Oval Ground, Ranchi",
+      "status": "KAR won",
       "score": []
     }
   ]
