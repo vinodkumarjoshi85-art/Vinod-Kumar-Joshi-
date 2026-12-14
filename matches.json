@@ -5,15 +5,23 @@
       "teams": [],
       "matchType": "ODI",
       "venue": "ACA-VDCA Cricket Stadium, Visakhapatnam",
-      "status": "In Progress",
+      "status": "SL won",
       "score": []
     },
     {
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "Zayed Cricket Stadium, Abu Dhabi",
-      "status": "In Progress",
+      "venue": "SuperSport Park, Centurion",
+      "status": "No Result",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "T20",
+      "venue": "Dubai International Cricket Stadium, Dubai",
+      "status": "DV won",
       "score": []
     },
     {
@@ -28,15 +36,7 @@
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "ICC Academy Ground No 2, Dubai",
-      "status": "In Progress",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "SuperSport Park, Centurion",
+      "venue": "Zayed Cricket Stadium, Abu Dhabi",
       "status": "Preview",
       "score": []
     },
