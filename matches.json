@@ -4,15 +4,15 @@
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "Zayed Cricket Stadium, Abu Dhabi",
-      "status": "In Progress",
+      "venue": "The Gabba, Brisbane",
+      "status": "SYS won",
       "score": []
     },
     {
       "name": "",
       "teams": [],
-      "matchType": "T20",
-      "venue": "The Gabba, Brisbane",
+      "matchType": "ODI",
+      "venue": "M. Chinnaswamy Stadium, Bengaluru",
       "status": "Preview",
       "score": []
     },
@@ -20,32 +20,32 @@
       "name": "",
       "teams": [],
       "matchType": "ODI",
-      "venue": "Wankhede Stadium, Mumbai",
-      "status": "INDWA won",
+      "venue": "Boland Park, Paarl",
+      "status": "Preview",
       "score": []
     },
     {
       "name": "",
       "teams": [],
       "matchType": "ODI",
-      "venue": "ACA-VDCA Cricket Stadium, Visakhapatnam",
-      "status": "SL won",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "TEST",
-      "venue": "Perth Stadium, Perth",
-      "status": "Draw",
+      "venue": "Rangiri Dambulla International Stadium, Dambulla",
+      "status": "AUSW won",
       "score": []
     },
     {
       "name": "",
       "teams": [],
       "matchType": "ODI",
-      "venue": "JSCA Oval Ground, Ranchi",
-      "status": "KAR won",
+      "venue": "Narendra Modi Stadium B Ground, Ahmedabad",
+      "status": "Preview",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "T20",
+      "venue": "Manuka Oval, Canberra",
+      "status": "Preview",
       "score": []
     }
   ]
