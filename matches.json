@@ -4,8 +4,24 @@
       "name": "",
       "teams": [],
       "matchType": "TEST",
-      "venue": "Adelaide Oval, Adelaide",
+      "venue": "The Wanderers Stadium, Johannesburg",
+      "status": "Lunch",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "T20",
+      "venue": "Bellerive Oval, Hobart",
       "status": "In Progress",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "TEST",
+      "venue": "Adelaide Oval, Adelaide",
+      "status": "Stumps",
       "score": []
     },
     {
@@ -19,25 +35,9 @@
     {
       "name": "",
       "teams": [],
-      "matchType": "TEST",
-      "venue": "The Wanderers Stadium, Johannesburg",
-      "status": "Preview",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
       "matchType": "T20",
-      "venue": "Bellerive Oval, Hobart",
+      "venue": "Dubai International Cricket Stadium, Dubai",
       "status": "Preview",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "Zayed Cricket Stadium, Abu Dhabi",
-      "status": "ADKR won",
       "score": []
     },
     {
