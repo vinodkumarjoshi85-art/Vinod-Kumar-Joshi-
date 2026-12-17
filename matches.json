@@ -5,15 +5,15 @@
       "teams": [],
       "matchType": "TEST",
       "venue": "The Wanderers Stadium, Johannesburg",
-      "status": "Lunch",
+      "status": "Stumps",
       "score": []
     },
     {
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "Bellerive Oval, Hobart",
-      "status": "In Progress",
+      "venue": "Dubai International Cricket Stadium, Dubai",
+      "status": "Ings Break",
       "score": []
     },
     {
@@ -22,6 +22,14 @@
       "matchType": "TEST",
       "venue": "Adelaide Oval, Adelaide",
       "status": "Stumps",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "T20",
+      "venue": "Bellerive Oval, Hobart",
+      "status": "BRH won",
       "score": []
     },
     {
@@ -36,16 +44,8 @@
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "Dubai International Cricket Stadium, Dubai",
+      "venue": "Melbourne Cricket Ground, Melbourne",
       "status": "Preview",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "ODI",
-      "venue": "Boland Park, Paarl",
-      "status": "INDW won",
       "score": []
     }
   ]
