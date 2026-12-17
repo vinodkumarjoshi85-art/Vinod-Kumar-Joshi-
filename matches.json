@@ -3,9 +3,33 @@
     {
       "name": "",
       "teams": [],
+      "matchType": "TEST",
+      "venue": "Adelaide Oval, Adelaide",
+      "status": "In Progress",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
       "matchType": "ODI",
       "venue": "M. Chinnaswamy Stadium, Bengaluru",
       "status": "IND won",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "TEST",
+      "venue": "The Wanderers Stadium, Johannesburg",
+      "status": "Preview",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "T20",
+      "venue": "Bellerive Oval, Hobart",
+      "status": "Preview",
       "score": []
     },
     {
@@ -22,30 +46,6 @@
       "matchType": "ODI",
       "venue": "Boland Park, Paarl",
       "status": "INDW won",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "TEST",
-      "venue": "Adelaide Oval, Adelaide",
-      "status": "Preview",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "TEST",
-      "venue": "The Wanderers Stadium, Johannesburg",
-      "status": "Preview",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "Manuka Oval, Canberra",
-      "status": "ADS won",
       "score": []
     }
   ]
