@@ -4,16 +4,8 @@
       "name": "",
       "teams": [],
       "matchType": "TEST",
-      "venue": "Adelaide Oval, Adelaide",
-      "status": "In Progress",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "TEST",
       "venue": "The Wanderers Stadium, Johannesburg",
-      "status": "Stumps",
+      "status": "Lunch",
       "score": []
     },
     {
@@ -21,6 +13,22 @@
       "teams": [],
       "matchType": "T20",
       "venue": "Melbourne Cricket Ground, Melbourne",
+      "status": "In Progress",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "TEST",
+      "venue": "Adelaide Oval, Adelaide",
+      "status": "Stumps",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "ODI",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
       "status": "Preview",
       "score": []
     },
@@ -28,8 +36,8 @@
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "Dubai International Cricket Stadium, Dubai",
-      "status": "DCP won",
+      "venue": "ICC Academy Ground No 2, Dubai",
+      "status": "In Progress",
       "score": []
     },
     {
@@ -38,14 +46,6 @@
       "matchType": "T20",
       "venue": "Sharjah Cricket Stadium, Sharjah",
       "status": "Preview",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "Bellerive Oval, Hobart",
-      "status": "BRH won",
       "score": []
     }
   ]
