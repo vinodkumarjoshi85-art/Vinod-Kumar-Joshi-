@@ -5,14 +5,14 @@
       "teams": [],
       "matchType": "TEST",
       "venue": "The Wanderers Stadium, Johannesburg",
-      "status": "Lunch",
+      "status": "Stumps",
       "score": []
     },
     {
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "Melbourne Cricket Ground, Melbourne",
+      "venue": "Sharjah Cricket Stadium, Sharjah",
       "status": "In Progress",
       "score": []
     },
@@ -35,17 +35,17 @@
     {
       "name": "",
       "teams": [],
-      "matchType": "T20",
-      "venue": "ICC Academy Ground No 2, Dubai",
-      "status": "In Progress",
+      "matchType": "ODI",
+      "venue": "Newlands, Cape Town",
+      "status": "Preview",
       "score": []
     },
     {
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "Sharjah Cricket Stadium, Sharjah",
-      "status": "Preview",
+      "venue": "Melbourne Cricket Ground, Melbourne",
+      "status": "MLS won",
       "score": []
     }
   ]
