@@ -4,22 +4,6 @@
       "name": "",
       "teams": [],
       "matchType": "TEST",
-      "venue": "The Wanderers Stadium, Johannesburg",
-      "status": "Stumps",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "Sharjah Cricket Stadium, Sharjah",
-      "status": "In Progress",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "TEST",
       "venue": "Adelaide Oval, Adelaide",
       "status": "Stumps",
       "score": []
@@ -35,6 +19,14 @@
     {
       "name": "",
       "teams": [],
+      "matchType": "TEST",
+      "venue": "The Wanderers Stadium, Johannesburg",
+      "status": "Stumps",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
       "matchType": "ODI",
       "venue": "Newlands, Cape Town",
       "status": "Preview",
@@ -43,9 +35,17 @@
     {
       "name": "",
       "teams": [],
+      "matchType": "TEST",
+      "venue": "Wankhede Stadium, Mumbai",
+      "status": "Preview",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
       "matchType": "T20",
-      "venue": "Melbourne Cricket Ground, Melbourne",
-      "status": "MLS won",
+      "venue": "Sharjah Cricket Stadium, Sharjah",
+      "status": "GG won",
       "score": []
     }
   ]
