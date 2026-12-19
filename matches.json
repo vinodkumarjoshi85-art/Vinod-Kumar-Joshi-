@@ -3,17 +3,17 @@
     {
       "name": "",
       "teams": [],
-      "matchType": "TEST",
-      "venue": "Adelaide Oval, Adelaide",
-      "status": "Lunch",
+      "matchType": "ODI",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "status": "In Progress",
       "score": []
     },
     {
       "name": "",
       "teams": [],
-      "matchType": "ODI",
-      "venue": "Narendra Modi Stadium, Ahmedabad",
-      "status": "Preview",
+      "matchType": "TEST",
+      "venue": "Adelaide Oval, Adelaide",
+      "status": "Stumps",
       "score": []
     },
     {
@@ -21,7 +21,15 @@
       "teams": [],
       "matchType": "TEST",
       "venue": "The Wanderers Stadium, Johannesburg",
-      "status": "Stumps",
+      "status": "In Progress",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "T20",
+      "venue": "Sydney Showground Stadium, Sydney",
+      "status": "In Progress",
       "score": []
     },
     {
@@ -29,14 +37,6 @@
       "teams": [],
       "matchType": "ODI",
       "venue": "Newlands, Cape Town",
-      "status": "Preview",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "TEST",
-      "venue": "Wankhede Stadium, Mumbai",
       "status": "Preview",
       "score": []
     },
