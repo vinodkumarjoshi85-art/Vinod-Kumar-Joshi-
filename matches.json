@@ -3,25 +3,9 @@
     {
       "name": "",
       "teams": [],
-      "matchType": "TEST",
-      "venue": "The Wanderers Stadium, Johannesburg",
-      "status": "ENG won",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
       "matchType": "T20",
       "venue": "Dubai International Cricket Stadium, Dubai",
-      "status": "In Progress",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "Perth Stadium, Perth",
-      "status": "PRS won",
+      "status": "ADKR won",
       "score": []
     },
     {
@@ -35,17 +19,33 @@
     {
       "name": "",
       "teams": [],
-      "matchType": "ODI",
-      "venue": "Narendra Modi Stadium, Ahmedabad",
-      "status": "IND won",
+      "matchType": "TEST",
+      "venue": "The Wanderers Stadium, Johannesburg",
+      "status": "ENG won",
       "score": []
     },
     {
       "name": "",
       "teams": [],
       "matchType": "ODI",
-      "venue": "Newlands, Cape Town",
-      "status": "INDW won",
+      "venue": "Bay Oval, Mount Maunganui",
+      "status": "Preview",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "ODI",
+      "venue": "Sanosara Cricket Ground A, Rajkot",
+      "status": "Preview",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "T20",
+      "venue": "Junction Oval, Melbourne",
+      "status": "Preview",
       "score": []
     }
   ]
