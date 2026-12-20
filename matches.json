@@ -5,7 +5,15 @@
       "teams": [],
       "matchType": "TEST",
       "venue": "The Wanderers Stadium, Johannesburg",
-      "status": "Lunch",
+      "status": "ENG won",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "T20",
+      "venue": "Dubai International Cricket Stadium, Dubai",
+      "status": "In Progress",
       "score": []
     },
     {
@@ -13,7 +21,7 @@
       "teams": [],
       "matchType": "T20",
       "venue": "Perth Stadium, Perth",
-      "status": "In Progress",
+      "status": "PRS won",
       "score": []
     },
     {
@@ -22,14 +30,6 @@
       "matchType": "TEST",
       "venue": "Adelaide Oval, Adelaide",
       "status": "Stumps",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "Dubai International Cricket Stadium, Dubai",
-      "status": "Preview",
       "score": []
     },
     {
