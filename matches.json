@@ -3,17 +3,17 @@
     {
       "name": "",
       "teams": [],
-      "matchType": "ODI",
-      "venue": "Narendra Modi Stadium, Ahmedabad",
-      "status": "IND won",
+      "matchType": "TEST",
+      "venue": "Adelaide Oval, Adelaide",
+      "status": "Stumps",
       "score": []
     },
     {
       "name": "",
       "teams": [],
       "matchType": "ODI",
-      "venue": "Newlands, Cape Town",
-      "status": "INDW won",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "status": "IND won",
       "score": []
     },
     {
@@ -27,9 +27,9 @@
     {
       "name": "",
       "teams": [],
-      "matchType": "TEST",
-      "venue": "Adelaide Oval, Adelaide",
-      "status": "Stumps",
+      "matchType": "T20",
+      "venue": "Perth Stadium, Perth",
+      "status": "Preview",
       "score": []
     },
     {
@@ -43,9 +43,9 @@
     {
       "name": "",
       "teams": [],
-      "matchType": "T20",
-      "venue": "Sydney Showground Stadium, Sydney",
-      "status": "SYT won",
+      "matchType": "ODI",
+      "venue": "Newlands, Cape Town",
+      "status": "INDW won",
       "score": []
     }
   ]
