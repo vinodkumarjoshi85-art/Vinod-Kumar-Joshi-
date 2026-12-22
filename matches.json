@@ -5,15 +5,7 @@
       "teams": [],
       "matchType": "T20",
       "venue": "Niranjan Shah Stadium, Khandheri, Rajkot",
-      "status": "Preview",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "Sydney Cricket Ground, Sydney",
-      "status": "In Progress",
+      "status": "IND won",
       "score": []
     },
     {
@@ -21,6 +13,30 @@
       "teams": [],
       "matchType": "ODI",
       "venue": "Mangaung Oval, Bloemfontein",
+      "status": "In Progress",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "T20",
+      "venue": "Sydney Cricket Ground, Sydney",
+      "status": "MLR won",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "ODI",
+      "venue": "Bay Oval, Mount Maunganui",
+      "status": "Preview",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "T20",
+      "venue": "Adelaide Oval, Adelaide",
       "status": "Preview",
       "score": []
     },
@@ -30,22 +46,6 @@
       "matchType": "TEST",
       "venue": "Adelaide Oval, Adelaide",
       "status": "NZ won",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "ODI",
-      "venue": "JSCA International Stadium Complex, Ranchi",
-      "status": "KAR won",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "Dubai International Cricket Stadium, Dubai",
-      "status": "ADKR won",
       "score": []
     }
   ]
