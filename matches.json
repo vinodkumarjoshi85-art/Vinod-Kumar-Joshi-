@@ -5,7 +5,7 @@
       "teams": [],
       "matchType": "T20",
       "venue": "Barabati Stadium, Cuttack",
-      "status": "Preview",
+      "status": "In Progress",
       "score": []
     },
     {
@@ -13,7 +13,7 @@
       "teams": [],
       "matchType": "T20",
       "venue": "Junction Oval, Melbourne",
-      "status": "Preview",
+      "status": "MLR won",
       "score": []
     },
     {
@@ -29,7 +29,7 @@
       "teams": [],
       "matchType": "ODI",
       "venue": "KSCA Cricket Ground, Alur",
-      "status": "In Progress",
+      "status": "MUM won",
       "score": []
     },
     {
@@ -37,7 +37,7 @@
       "teams": [],
       "matchType": "ODI",
       "venue": "Gujarat College Ground, Ahmedabad",
-      "status": "Ings Break",
+      "status": "CG won",
       "score": []
     },
     {
@@ -45,7 +45,7 @@
       "teams": [],
       "matchType": "ODI",
       "venue": "Taurian World School Ground, Ranchi",
-      "status": "Ings Break",
+      "status": "KAR won",
       "score": []
     }
   ]
