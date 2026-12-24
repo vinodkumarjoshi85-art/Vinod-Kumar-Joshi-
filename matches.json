@@ -12,8 +12,8 @@
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "Adelaide Oval, Adelaide",
-      "status": "ADS won",
+      "venue": "Junction Oval, Melbourne",
+      "status": "Preview",
       "score": []
     },
     {
@@ -27,9 +27,17 @@
     {
       "name": "",
       "teams": [],
-      "matchType": "T20",
-      "venue": "Junction Oval, Melbourne",
-      "status": "Preview",
+      "matchType": "ODI",
+      "venue": "KSCA Cricket Ground, Alur",
+      "status": "In Progress",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "ODI",
+      "venue": "Gujarat College Ground, Ahmedabad",
+      "status": "Ings Break",
       "score": []
     },
     {
@@ -37,15 +45,7 @@
       "teams": [],
       "matchType": "ODI",
       "venue": "Taurian World School Ground, Ranchi",
-      "status": "Preview",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "ODI",
-      "venue": "KSCA Cricket Ground, Alur",
-      "status": "Preview",
+      "status": "Ings Break",
       "score": []
     }
   ]
