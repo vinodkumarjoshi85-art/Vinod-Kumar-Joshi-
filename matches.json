@@ -19,9 +19,25 @@
     {
       "name": "",
       "teams": [],
+      "matchType": "TEST",
+      "venue": "SuperSport Park, Centurion",
+      "status": "Preview",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
       "matchType": "T20",
-      "venue": "Junction Oval, Melbourne",
-      "status": "MLR won",
+      "venue": "Sydney Cricket Ground, Sydney",
+      "status": "Preview",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "T20",
+      "venue": "Perth Stadium, Perth",
+      "status": "Preview",
       "score": []
     },
     {
@@ -30,22 +46,6 @@
       "matchType": "ODI",
       "venue": "Mangaung Oval, Bloemfontein",
       "status": "INDW won",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "ODI",
-      "venue": "KSCA Cricket Ground, Alur",
-      "status": "MUM won",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "ODI",
-      "venue": "Taurian World School Ground, Ranchi",
-      "status": "KAR won",
       "score": []
     }
   ]
