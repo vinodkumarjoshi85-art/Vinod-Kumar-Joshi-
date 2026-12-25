@@ -11,6 +11,14 @@
     {
       "name": "",
       "teams": [],
+      "matchType": "TEST",
+      "venue": "Melbourne Cricket Ground, Melbourne",
+      "status": "Preview",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
       "matchType": "T20",
       "venue": "Junction Oval, Melbourne",
       "status": "MLR won",
@@ -30,14 +38,6 @@
       "matchType": "ODI",
       "venue": "KSCA Cricket Ground, Alur",
       "status": "MUM won",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "ODI",
-      "venue": "Gujarat College Ground, Ahmedabad",
-      "status": "CG won",
       "score": []
     },
     {
