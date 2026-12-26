@@ -5,22 +5,14 @@
       "teams": [],
       "matchType": "TEST",
       "venue": "SuperSport Park, Centurion",
-      "status": "Lunch",
+      "status": "Stumps",
       "score": []
     },
     {
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "Sydney Cricket Ground, Sydney",
-      "status": "In Progress",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "Perth Stadium, Perth",
+      "venue": "Willowmoore Park, Benoni",
       "status": "In Progress",
       "score": []
     },
@@ -36,16 +28,24 @@
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "Willowmoore Park, Benoni",
+      "venue": "Maharashtra Cricket Association Stadium, Pune",
       "status": "Preview",
       "score": []
     },
     {
       "name": "",
       "teams": [],
-      "matchType": "ODI",
-      "venue": "ADSA Railways Cricket Ground, Ahmedabad",
-      "status": "Preview",
+      "matchType": "T20",
+      "venue": "Perth Stadium, Perth",
+      "status": "MLS won",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "T20",
+      "venue": "Sydney Cricket Ground, Sydney",
+      "status": "SYS won",
       "score": []
     }
   ]
