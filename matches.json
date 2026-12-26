@@ -4,24 +4,8 @@
       "name": "",
       "teams": [],
       "matchType": "TEST",
-      "venue": "Melbourne Cricket Ground, Melbourne",
-      "status": "Break",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "Barabati Stadium, Cuttack",
-      "status": "IND won",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "TEST",
       "venue": "SuperSport Park, Centurion",
-      "status": "Preview",
+      "status": "Lunch",
       "score": []
     },
     {
@@ -29,7 +13,7 @@
       "teams": [],
       "matchType": "T20",
       "venue": "Sydney Cricket Ground, Sydney",
-      "status": "Preview",
+      "status": "In Progress",
       "score": []
     },
     {
@@ -37,7 +21,15 @@
       "teams": [],
       "matchType": "T20",
       "venue": "Perth Stadium, Perth",
-      "status": "Preview",
+      "status": "In Progress",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "TEST",
+      "venue": "Melbourne Cricket Ground, Melbourne",
+      "status": "Stumps",
       "score": []
     },
     {
@@ -45,6 +37,14 @@
       "teams": [],
       "matchType": "T20",
       "venue": "Willowmoore Park, Benoni",
+      "status": "Preview",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "ODI",
+      "venue": "ADSA Railways Cricket Ground, Ahmedabad",
       "status": "Preview",
       "score": []
     }
