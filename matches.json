@@ -4,16 +4,16 @@
       "name": "",
       "teams": [],
       "matchType": "TEST",
-      "venue": "Melbourne Cricket Ground, Melbourne",
+      "venue": "SuperSport Park, Centurion",
       "status": "In Progress",
       "score": []
     },
     {
       "name": "",
       "teams": [],
-      "matchType": "TEST",
-      "venue": "SuperSport Park, Centurion",
-      "status": "Stumps",
+      "matchType": "T20",
+      "venue": "Sydney Showground Stadium, Sydney",
+      "status": "In Progress",
       "score": []
     },
     {
@@ -27,25 +27,25 @@
     {
       "name": "",
       "teams": [],
+      "matchType": "TEST",
+      "venue": "Melbourne Cricket Ground, Melbourne",
+      "status": "Stumps",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "ODI",
+      "venue": "KSCA Cricket (2) Ground, Alur",
+      "status": "In Progress",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
       "matchType": "T20",
       "venue": "Willowmoore Park, Benoni",
       "status": "INDW won",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "Perth Stadium, Perth",
-      "status": "MLS won",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "Sydney Cricket Ground, Sydney",
-      "status": "SYS won",
       "score": []
     }
   ]
