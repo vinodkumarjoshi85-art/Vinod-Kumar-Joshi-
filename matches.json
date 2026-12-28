@@ -21,7 +21,7 @@
       "teams": [],
       "matchType": "T20",
       "venue": "The Gabba, Brisbane",
-      "status": "Preview",
+      "status": "BRH won",
       "score": []
     },
     {
@@ -36,16 +36,16 @@
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "Sydney Showground Stadium, Sydney",
-      "status": "SYT won",
+      "venue": "Bellerive Oval, Hobart",
+      "status": "Preview",
       "score": []
     },
     {
       "name": "",
       "teams": [],
       "matchType": "ODI",
-      "venue": "KSCA Cricket (2) Ground, Alur",
-      "status": "GUJ won",
+      "venue": "KSCA Cricket Ground, Alur",
+      "status": "Preview",
       "score": []
     }
   ]
