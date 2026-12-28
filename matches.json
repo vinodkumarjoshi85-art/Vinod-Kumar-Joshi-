@@ -4,8 +4,24 @@
       "name": "",
       "teams": [],
       "matchType": "TEST",
+      "venue": "SuperSport Park, Centurion",
+      "status": "Stumps",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "TEST",
       "venue": "Melbourne Cricket Ground, Melbourne",
-      "status": "In Progress",
+      "status": "Stumps",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "T20",
+      "venue": "The Gabba, Brisbane",
+      "status": "Preview",
       "score": []
     },
     {
@@ -14,14 +30,6 @@
       "matchType": "T20",
       "venue": "Maharashtra Cricket Association Stadium, Pune",
       "status": "IND won",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "TEST",
-      "venue": "SuperSport Park, Centurion",
-      "status": "Stumps",
       "score": []
     },
     {
@@ -38,14 +46,6 @@
       "matchType": "ODI",
       "venue": "KSCA Cricket (2) Ground, Alur",
       "status": "GUJ won",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "The Gabba, Brisbane",
-      "status": "Preview",
       "score": []
     }
   ]
