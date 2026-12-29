@@ -5,7 +5,7 @@
       "teams": [],
       "matchType": "T20",
       "venue": "Senwes Park, Potchefstroom",
-      "status": "In Progress",
+      "status": "RSAW won",
       "score": []
     },
     {
@@ -19,17 +19,17 @@
     {
       "name": "",
       "teams": [],
-      "matchType": "T20",
-      "venue": "Bellerive Oval, Hobart",
-      "status": "MLS won",
+      "matchType": "TEST",
+      "venue": "Melbourne Cricket Ground, Melbourne",
+      "status": "Stumps",
       "score": []
     },
     {
       "name": "",
       "teams": [],
-      "matchType": "TEST",
-      "venue": "Melbourne Cricket Ground, Melbourne",
-      "status": "Stumps",
+      "matchType": "T20",
+      "venue": "Perth Stadium, Perth",
+      "status": "Preview",
       "score": []
     },
     {
@@ -43,9 +43,9 @@
     {
       "name": "",
       "teams": [],
-      "matchType": "ODI",
-      "venue": "KSCA Cricket Ground, Alur",
-      "status": "MUM won",
+      "matchType": "T20",
+      "venue": "Bellerive Oval, Hobart",
+      "status": "MLS won",
       "score": []
     }
   ]
