@@ -3,9 +3,17 @@
     {
       "name": "",
       "teams": [],
+      "matchType": "T20",
+      "venue": "Senwes Park, Potchefstroom",
+      "status": "In Progress",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
       "matchType": "TEST",
       "venue": "SuperSport Park, Centurion",
-      "status": "In Progress",
+      "status": "RSA won",
       "score": []
     },
     {
@@ -13,7 +21,7 @@
       "teams": [],
       "matchType": "T20",
       "venue": "Bellerive Oval, Hobart",
-      "status": "In Progress",
+      "status": "MLS won",
       "score": []
     },
     {
@@ -27,17 +35,9 @@
     {
       "name": "",
       "teams": [],
-      "matchType": "T20",
-      "venue": "Senwes Park, Potchefstroom",
-      "status": "Preview",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
       "matchType": "ODI",
       "venue": "Gujarat College Ground, Ahmedabad",
-      "status": "In Progress",
+      "status": "MAH won",
       "score": []
     },
     {
@@ -45,7 +45,7 @@
       "teams": [],
       "matchType": "ODI",
       "venue": "KSCA Cricket Ground, Alur",
-      "status": "In Progress",
+      "status": "MUM won",
       "score": []
     }
   ]
