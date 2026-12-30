@@ -4,7 +4,7 @@
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "Perth Stadium, Perth",
+      "venue": "Senwes Park, Potchefstroom",
       "status": "Ings Break",
       "score": []
     },
@@ -20,8 +20,16 @@
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "Senwes Park, Potchefstroom",
+      "venue": "Adelaide Oval, Adelaide",
       "status": "Preview",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "T20",
+      "venue": "Perth Stadium, Perth",
+      "status": "SYT won",
       "score": []
     },
     {
@@ -38,14 +46,6 @@
       "matchType": "T20",
       "venue": "Hagley Oval, Christchurch",
       "status": "CNTBRY won",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "Senwes Park, Potchefstroom",
-      "status": "RSAW won",
       "score": []
     }
   ]
