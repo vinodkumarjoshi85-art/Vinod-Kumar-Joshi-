@@ -3,9 +3,17 @@
     {
       "name": "",
       "teams": [],
+      "matchType": "T20",
+      "venue": "Perth Stadium, Perth",
+      "status": "Ings Break",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
       "matchType": "TEST",
       "venue": "Melbourne Cricket Ground, Melbourne",
-      "status": "Break",
+      "status": "Draw",
       "score": []
     },
     {
@@ -13,7 +21,7 @@
       "teams": [],
       "matchType": "T20",
       "venue": "Senwes Park, Potchefstroom",
-      "status": "RSAW won",
+      "status": "Preview",
       "score": []
     },
     {
@@ -28,24 +36,16 @@
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "Perth Stadium, Perth",
-      "status": "Preview",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "ODI",
-      "venue": "Gujarat College Ground, Ahmedabad",
-      "status": "MAH won",
+      "venue": "Hagley Oval, Christchurch",
+      "status": "CNTBRY won",
       "score": []
     },
     {
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "Bellerive Oval, Hobart",
-      "status": "MLS won",
+      "venue": "Senwes Park, Potchefstroom",
+      "status": "RSAW won",
       "score": []
     }
   ]
