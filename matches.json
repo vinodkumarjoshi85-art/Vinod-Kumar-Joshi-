@@ -4,8 +4,24 @@
       "name": "",
       "teams": [],
       "matchType": "T20",
+      "venue": "Adelaide Oval, Adelaide",
+      "status": "In Progress",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "T20",
       "venue": "Senwes Park, Potchefstroom",
       "status": "RSAW won",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "T20",
+      "venue": "Melbourne Cricket Ground, Melbourne",
+      "status": "Preview",
       "score": []
     },
     {
@@ -20,16 +36,8 @@
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "Adelaide Oval, Adelaide",
+      "venue": "The Gabba, Brisbane",
       "status": "Preview",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "Perth Stadium, Perth",
-      "status": "SYT won",
       "score": []
     },
     {
@@ -38,14 +46,6 @@
       "matchType": "TEST",
       "venue": "SuperSport Park, Centurion",
       "status": "RSA won",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "Hagley Oval, Christchurch",
-      "status": "CNTBRY won",
       "score": []
     }
   ]
