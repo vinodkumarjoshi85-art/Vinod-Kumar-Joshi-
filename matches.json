@@ -4,8 +4,16 @@
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "Adelaide Oval, Adelaide",
-      "status": "ADS won",
+      "venue": "The Gabba, Brisbane",
+      "status": "BRH won",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "T20",
+      "venue": "Melbourne Cricket Ground, Melbourne",
+      "status": "SYS won",
       "score": []
     },
     {
@@ -20,8 +28,8 @@
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "Melbourne Cricket Ground, Melbourne",
-      "status": "Preview",
+      "venue": "Adelaide Oval, Adelaide",
+      "status": "ADS won",
       "score": []
     },
     {
@@ -30,14 +38,6 @@
       "matchType": "TEST",
       "venue": "Melbourne Cricket Ground, Melbourne",
       "status": "Draw",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "The Gabba, Brisbane",
-      "status": "Preview",
       "score": []
     },
     {
