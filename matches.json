@@ -3,6 +3,30 @@
     {
       "name": "",
       "teams": [],
+      "matchType": "ODI",
+      "venue": "Dr PVG Raju ACA Sports Complex, Vizianagaram, Andhra Pradesh",
+      "status": "In Progress",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "T20",
+      "venue": "Sydney Showground Stadium, Sydney",
+      "status": "In Progress",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
+      "matchType": "ODI",
+      "venue": "ACA-VDCA Cricket Stadium, Visakhapatnam",
+      "status": "In Progress",
+      "score": []
+    },
+    {
+      "name": "",
+      "teams": [],
       "matchType": "T20",
       "venue": "The Gabba, Brisbane",
       "status": "BRH won",
@@ -20,32 +44,8 @@
       "name": "",
       "teams": [],
       "matchType": "T20",
-      "venue": "Senwes Park, Potchefstroom",
-      "status": "RSAW won",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "T20",
-      "venue": "Adelaide Oval, Adelaide",
-      "status": "ADS won",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "TEST",
-      "venue": "Melbourne Cricket Ground, Melbourne",
-      "status": "Draw",
-      "score": []
-    },
-    {
-      "name": "",
-      "teams": [],
-      "matchType": "TEST",
-      "venue": "SuperSport Park, Centurion",
-      "status": "RSA won",
+      "venue": "Seddon Park, Hamilton",
+      "status": "AKL won",
       "score": []
     }
   ]
